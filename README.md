@@ -162,6 +162,21 @@ https://maventech-executive-sales-dashboard-ijqptjfwlu6mcmmhpgwz2q.streamlit.app
 
 https://github.com/rowanelsayed255-coder/maventech-executive-sales-dashboard
 
+
 ## 12. Dashboard Screenshots
 
-Screenshots of the deployed dashboard will be included here.
+### Executive Dashboard Overview
+![Dashboard Overview](screenshots/dashboard-overview.png)
+
+### 1. Monthly Won Revenue Trend
+![Monthly Revenue Trend](screenshots/chart-1-monthly-revenue.png)
+
+### 2. Won Revenue by Product & 3. Product Price vs Actual Deal Value
+![Revenue by Product](screenshots/product-revenue.png)
+![Product Price vs Deal Value](screenshots/price-deal.png)
+
+### 4. Win Rate by Regional Office
+![Win Rate by Region](screenshots/regional-win-rate.png)
+
+### Automated Business Insights and Data Export
+![Business Insights](screenshots/dashboard-insights.png)

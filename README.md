@@ -150,18 +150,18 @@ Run the Streamlit dashboard:
 python -m streamlit run app.py
 ```
 
+
 ## 10. Live Dashboard
 
-**Live Application URL:** To be added after deployment.
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://maventech-executive-sales-dashboard-ijqptjfwlu6mcmmhpgwz2q.streamlit.app/)
 
-**GitHub Repository:** To be added after publishing the project.
+**Live Application:**  
+https://maventech-executive-sales-dashboard-ijqptjfwlu6mcmmhpgwz2q.streamlit.app/
 
-## 11. Dashboard Screenshots
+## 11. GitHub Repository
 
-Screenshots of the interactive dashboard will be included here before final submission.
+https://github.com/rowanelsayed255-coder/maventech-executive-sales-dashboard
 
----
+## 12. Dashboard Screenshots
 
-**Project:** MavenTech – Executive Sales Dashboard  
-**Course:** Business Intelligence and Data Mining  
-**Tools:** Python, Streamlit, Pandas, and Plotly
+Screenshots of the deployed dashboard will be included here.
